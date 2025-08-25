@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+CRC: 3500950616
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 60b5b0dd4210523de8a707c68871c98f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 91c7c045dc4cf15a49781a7aeb0c29d0
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 82e4bf34885e5824398aad2e9cf5e80d, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/BuildResources/Model/Prefabs/Player.prefab
+Dependencies: []

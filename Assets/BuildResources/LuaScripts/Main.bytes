@@ -1,0 +1,40 @@
+Manager = CS.Framework.Manager.Manager
+PathUtil = CS.Framework.Util.PathUtil
+Vector3 = CS.UnityEngine.Vector3
+Input = CS.UnityEngine.Input
+KeyCode = CS.UnityEngine.KeyCode
+Time = CS.UnityEngine.Time
+Json = require("rapidjson")
+Log = require("log")
+AppConst = CS.AppConst
+require("class")
+base_msg = require("message.base_msg")
+msg_mgr = require("message.msg_mgr")
+
+local ui_group = 
+{
+	"Main",
+	"UI",
+	"Box",
+}
+
+local entity_group =
+{
+	"Player",
+	"Manager",
+	"Effect",
+}
+
+Manager.UI:SetUIGroup(ui_group)
+Manager.Entity:SetEntityGroup(entity_group)
+function main()
+	msg_mgr.init()
+	--Manager.Net:Init()
+	--Manager.Net:ConnectedServer("192.168.61.1", 8000)
+
+	Manager.UI:OpenUI("TestUI", "Main", "ui.TestUI")
+	--Manager.UI:OpenUI("TestUI1", "Main", "ui.TestUI1")
+	--Manager.Scene:LoadScene("Test01", "scene.Scene01")
+end
+
+--main();

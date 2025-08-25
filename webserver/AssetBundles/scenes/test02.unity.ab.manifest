@@ -1,0 +1,41 @@
+ManifestFileVersion: 0
+CRC: 910994907
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 333a6092e410f396970f6f6c1da648e5
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 078b6bfe6de661ebd8022d249d7da7db
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 104
+  Script: {instanceID: 0}
+- Class: 157
+  Script: {instanceID: 0}
+- Class: 196
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/BuildResources/Scenes/Test02.unity
+Dependencies: []

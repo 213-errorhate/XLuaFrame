@@ -1,0 +1,19 @@
+ManifestFileVersion: 0
+CRC: 966790192
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e17a4afcd41dfe2365f1d9d550ce4fac
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2d8df09e698f722ada1caa03d3413830
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/BuildResources/UI/Res/slider_handle.png
+Dependencies: []

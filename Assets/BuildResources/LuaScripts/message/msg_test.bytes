@@ -1,0 +1,13 @@
+local msg_test = Class(base_msg)
+
+--消息发送
+function msg_test:ctor()
+  self:add_req_res("first_test",1000,"id","user","password","listTest")
+end
+
+--消息接收
+function msg_test:res_first_test(message )
+	Log.Warning(message)
+end
+
+return msg_test
